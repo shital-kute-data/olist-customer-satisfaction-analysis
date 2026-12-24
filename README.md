@@ -107,6 +107,8 @@ Model explainability techniques such as SHAP and LIME were also explored to unde
 
 - Product categories with lower customer satisfaction.
 
+ ![Customer Satisfaction Dashboard](Customer_Satisfaction_Dashboard.png)
+
 ## Dashboard 2: Customer Dissatisfaction Prediction
 
 - Orders flagged for potential dissatisfaction.
