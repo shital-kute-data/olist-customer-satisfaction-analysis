@@ -117,6 +117,8 @@ Model explainability techniques such as SHAP and LIME were also explored to unde
 
 - Risk classification and dissatisfaction probability.
 
+![Customer Dissatisfaction Prediction Dashboard](Customer_Dissatisfaction_Prediction.png)
+
 ## Key Findings
 
 - Approximately 78.93% of the analysed orders were classified as satisfied, while 21.07% were classified as dissatisfied.
